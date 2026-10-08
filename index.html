@@ -38,7 +38,7 @@
         "@type": "SoftwareApplication",
         "name": "DeepRead",
         "applicationCategory": "EducationalApplication",
-        "operatingSystem": "macOS, Linux",
+        "operatingSystem": "macOS, Windows, Linux",
         "description": "一款将 AI 问答锚定到论文原文的桌面精读应用。",
         "url": "https://zhikangsu.github.io/DeepRead/",
         "downloadUrl": "https://github.com/zhikangSu/DeepRead/releases/latest",
@@ -421,7 +421,7 @@
             <span class="section-kicker">下载体验</span>
             <h2 id="download-title">选择你的系统，开始阅读。</h2>
             <p class="release-copy" aria-live="polite">
-              当前发布版本 <strong data-release-label>v0.1.21</strong> · 安装包托管于 GitHub Releases
+              最新发布 <strong data-release-label>v0.1.23</strong> · 安装包托管于 GitHub Releases
             </p>
           </div>
 
@@ -433,13 +433,13 @@
                 </svg>
               </div>
               <div class="system-copy">
-                <small>macOS</small>
+                <small>macOS · <span data-platform-version="mac">v0.1.23</span></small>
                 <h3>Apple Silicon</h3>
                 <p>适用于 M1、M2、M3、M4 系列 Mac。</p>
               </div>
               <a
                 class="button button-dark download-button"
-                href="https://github.com/zhikangSu/DeepRead/releases/latest"
+                href="https://github.com/zhikangSu/DeepRead/releases/download/v0.1.23/DeepRead-0.1.23-arm64.dmg"
                 data-download="mac"
               >下载 DMG <span>↓</span></a>
             </article>
@@ -453,19 +453,19 @@
                 </svg>
               </div>
               <div class="system-copy">
-                <small>Linux</small>
+                <small>Linux · <span data-platform-version="linux-deb">v0.1.21</span></small>
                 <h3>x64 / amd64</h3>
                 <p>提供 Debian 安装包与 AppImage。</p>
               </div>
               <div class="download-pair">
                 <a
                   class="button button-dark download-button"
-                  href="https://github.com/zhikangSu/DeepRead/releases/latest"
+                  href="https://github.com/zhikangSu/DeepRead/releases/download/v0.1.21/articleread-linux-desktop_0.1.21_amd64.deb"
                   data-download="linux-deb"
                 >下载 DEB <span>↓</span></a>
                 <a
                   class="button button-ghost download-button"
-                  href="https://github.com/zhikangSu/DeepRead/releases/latest"
+                  href="https://github.com/zhikangSu/DeepRead/releases/download/v0.1.21/DeepRead-0.1.21.AppImage"
                   data-download="linux-appimage"
                 >AppImage</a>
               </div>
@@ -475,7 +475,7 @@
           <div class="prerequisite-note reveal">
             <div class="note-symbol">i</div>
             <p>
-              <strong>使用 AI 问答前：</strong>请先在电脑上安装并登录 Claude Code 或 Codex CLI。调用会使用你自己的账号与订阅额度，DeepRead 不会捆绑模型或账号。
+              <strong>使用 AI 问答前：</strong>Mac 0.1.23 可在设置页通过官方安装助手配置 Claude Code、Codex、Kimi Code 或 OpenCode。登录与 Provider 配置由你完成，DeepRead 不会捆绑模型或账号。
             </p>
           </div>
         </div>
@@ -505,8 +505,8 @@
               <p>兼容当前桌面壳的 Core 功能更新可以在设置页安装；涉及桌面壳能力的版本仍需要从 GitHub Releases 下载新的完整安装包。</p>
             </details>
             <details>
-              <summary>暂时没有 Windows 版本吗？</summary>
-              <p>目前正式安装包支持 macOS Apple Silicon 与 Linux x64。其他平台的进展会在 GitHub Releases 中更新。</p>
+              <summary>有 Windows 版本吗？</summary>
+              <p>已有 Windows x64 版本。<a data-download="windows" href="https://github.com/zhikangSu/DeepRead/releases/download/v0.1.22/DeepRead-0.1.22-windows-x64.exe">下载 Windows 安装包</a>（<span data-platform-version="windows">v0.1.22</span>）。各平台独立发布，请下载对应系统的安装包。</p>
             </details>
           </div>
         </div>

@@ -27,6 +27,16 @@ DeepRead 是一款面向论文精读的桌面应用。核心在于：你向 AI �
 
 ## 下载流程
 
+### Mac 0.1.23 新功能
+
+- 用书签标记重点论文，并一键筛选。
+- AI 根据标题、摘要和主题提出整理建议；逐项确认后应用，保留分类恢复副本。
+- 标签右键菜单支持关闭其他论文和关闭全部论文，保留阅读位置。
+- 设置页提供 Claude Code、Codex、Kimi Code、OpenCode 官方安装助手，按运行设备的系统显示命令，并可打开终端安装；账号登录由用户本人完成。
+- 同时包含 Kimi/OpenCode 引擎、按次选择 GitHub 代码参考、PDF 智能链接与独立划词翻译等网页改进。
+
+以上新增能力以 Mac 0.1.23 为准，旧 Windows/Linux 包不包含本次更新。此版本提供完整 DMG/ZIP，不另发内核增量包。
+
 ### 1. 使用前准备
 
 AI 问答会调用你本机已经安装并登录的工具。使用前请至少准备其中一种：
@@ -34,18 +44,20 @@ AI 问答会调用你本机已经安装并登录的工具。使用前请至少�
 - Claude Code：安装并完成登录，可在终端中用 `claude --version` 检查。
 - Codex：Windows 用户可以安装并登录 Codex 桌面 App，或单独安装并登录 Codex CLI。DeepRead 会自动发现 Codex App 随附的 `codex.exe`，因此只安装 Codex App 时，即使 CMD/PowerShell 中无法直接运行 `codex`，DeepRead 仍可能正常使用；请以 DeepRead 设置页显示的引擎状态为准。
 
+Mac 0.1.23 可从“设置 → 问答引擎 → 官方安装”查看对应系统的安装和登录指引。安装命令来自各引擎的官方文档；安装助手不会自动完成第三方账号授权。
+
 DeepRead 不内置 Claude Code、Codex 账号或订阅，使用的是你自己的本机安装和登录状态。新安装或重新登录工具后，请重启 DeepRead。
 
 Claude Code 使用第三方 API 或兼容服务时，仍需安装真实的 Claude Code CLI；API 配置成功并不等于 CLI 已安装。Windows 用户可在 CMD 中运行 `where.exe claude` 和 `claude --version` 排查。Windows 0.1.22 已修复新版 npm 安装方式中 `claude.cmd` 指向包内原生 `claude.exe` 时无法识别的问题。
 
 ### 2. 下载应用
 
-Windows 最新版本为 **0.1.22**，请前往 [v0.1.22 Releases 页面](https://github.com/zhikangSu/DeepRead/releases/tag/v0.1.22) 下载。macOS 与 Linux 当前仍使用 [v0.1.21](https://github.com/zhikangSu/DeepRead/releases/tag/v0.1.21)。
+macOS Apple Silicon 最新版本为 **[0.1.23](https://github.com/zhikangSu/DeepRead/releases/tag/v0.1.23)**。Windows 继续使用 [0.1.22](https://github.com/zhikangSu/DeepRead/releases/tag/v0.1.22)，Linux 继续使用 [0.1.21](https://github.com/zhikangSu/DeepRead/releases/tag/v0.1.21)。本次仅更新 Mac 安装包。
 
 | 系统 | 架构 | 推荐安装包 |
 | --- | --- | --- |
 | Windows | x64（已在 Windows 11 验证） | `DeepRead-0.1.22-windows-x64.exe` |
-| macOS | Apple Silicon / arm64 | `DeepRead-0.1.21-arm64.dmg` |
+| macOS | Apple Silicon / arm64 | `DeepRead-0.1.23-arm64.dmg` |
 | Linux | x64 / amd64 | `articleread-linux-desktop_0.1.21_amd64.deb` |
 
 Windows 同时提供 `DeepRead-0.1.22-windows-x64.zip` 免安装压缩包。一般用户推荐使用 `.exe` 安装器；ZIP 必须完整解压后再运行，其中的用户数据仍保存在系统用户目录，并不属于“数据随程序移动”的便携模式。
@@ -71,7 +83,9 @@ Windows 标准安装包已内置用于译文 PDF 生成的 TinyTeX、ctex 和 Fa
 
 #### macOS
 
-1. 打开下载的 `DeepRead-0.1.21-arm64.dmg`。
+0.1.23 为 ad-hoc 签名构建，未做 Apple Developer ID 签名或公证。请对照 Release 页面中的 SHA256 校验值确认下载完整性。
+
+1. 打开下载的 `DeepRead-0.1.23-arm64.dmg`。
 2. 将 `DeepRead.app` 拖入 `/Applications` 文件夹。
 3. 从“应用程序”中打开 DeepRead。
 
